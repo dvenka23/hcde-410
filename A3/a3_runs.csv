@@ -1,1 +1,40 @@
 run,prompt,model,version,timestamp,output,verified,notes
+1,"Look through this information about cows in the US and summarize the information into three sentences. Also tell me how many cows were in America as of January 2026: https://allaboutbison.com/cattle-history-in-north-america/ , https://livestockconservancy.org/2026/06/08/heritage-cattle-in-american-history/ , https://www.nass.usda.gov/newsroom/2026/01-30-2026.  ",Claude,Opus 5.5,6:19,"Summary: The first cattle in the Americas were Spanish stock that came in the 1500s, and their descendants became the Texas Longhorn and other American breeds: Florida Cracker, Pineywoods, Texas Longhorn, and Corriente. More cattle came through French and English colonies, including Virginia (1611) and Plymouth (1629). Herds were used for milk, beef, leather, tallow, and draft power, and they expanded into the huge Texas herds and trail drives that replaced bison on the plains. Since the mid-1900s, industrial farming has favored high-yield beef and dairy breeds, and that has reduced the numbers of these multipurpose cattle, which threatens genetic diversity. 
+livestockconservancy.org
+allaboutbison.com
+
+Cattle as of January 2026: USDA counted 86.2 million head of cattle and calves on U.S. farms as of Jan. 1, 2026. That's slightly below the 86.5 million head on January 1, 2025, and it includes 27.6 million beef cows and milk cows, at 9.57 million head. The count has been falling since 2019 and is the smallest U.S. cattle inventory in decades. 
+usda
+usda
+
+The USDA link you sent wouldn't load for me, so the January figures come from the same USDA report on another USDA website.",yes,"The information is correct but I asked for three sentences and the number of cows in January 2026. This is not just overkill, this is an incorrect number of sentences and gives information I specifically did not ask for, making this answer ""wrong"""
+2,"Look through this information about cows in the US and summarize the information into three sentences. Also tell me how many cows were in America as of January 2026: https://allaboutbison.com/cattle-history-in-north-america/ , https://livestockconservancy.org/2026/06/08/heritage-cattle-in-american-history/ , https://www.nass.usda.gov/newsroom/2026/01-30-2026.  ",Claude,Opus 5.6,6:19,"Three-sentence summary: Cattle aren't native to the Americas. Spanish ships brought them from Spain and the Caribbean in the early 1500s, and the first are traced to Mexico's Panuco River area in 1521. From there, herds spread through Texas, Florida, the colonies and California, which led to famous lines like the Texas Longhorn and to the post-Civil War trail drives that moved cattle north to the Kansas railheads. Later, immigrants brought breeds of their own, but starting in the mid-20th century, industrial farming's preference for high-yield beef and dairy breeds has pushed hardy, multipurpose heritage cattle toward endangerment, which threatens genetic diversity. Meanwhile, the overall U.S. herd keeps getting smaller and is now at its lowest level in 75 years. 
+allaboutbison.com
+ +2
+
+Cows in America as of January 2026: USDA counted 86.2 million head of cattle and calves on U.S. farms as of Jan. 1, 2026. That's down slightly from 86.5 million head on January 1, 2025. If you mean only cows in the strict sense, cows and heifers that have calved came to 37.2 million head, and beef cows were down 1% from 2025 at 27.6 million head. 
+data.nass.usda.gov
+ +2
+
+The USDA link you gave blocked my request, so I got these numbers from the same January 30, 2026 USDA release through its printable PDF.",yes,"Once again, Claude gave me an answer that was too long."
+3,"Look through this information about cows in the US and summarize the information into three sentences. Also tell me how many cows were in America as of January 2026: https://allaboutbison.com/cattle-history-in-north-america/ , https://livestockconservancy.org/2026/06/08/heritage-cattle-in-american-history/ , https://www.nass.usda.gov/newsroom/2026/01-30-2026.  ",Claude,Opus 5.7,6:20,"The USDA newsroom link wouldn't load for me, so I used the printable copy of the same January 30, 2026 USDA release and the full Cattle report instead.
+
+Three-sentence summary:
+
+Spanish colonists first brought cattle to the Americas in the 1490s, and those herds moved north into Mexico, the Southwest, Florida, Louisiana and California. English settlers brought their own cattle to the eastern colonies, including Devon cattle shipped from England to Plymouth in 1623. 
+livestockconservancy.org
+Early cattle provided milk, beef, leather, tallow, and draft power. Texas Longhorns became the cowboy-era trail herds, and Texas alone was estimated to hold about 3.8 million cattle by 1870. As cattle spread across the Plains, they took over land the bison had occupied. 
+livestockconservancy.org
+allaboutbison.com
+Starting in the mid-1900s, industrial farming shifted toward high-yield beef and dairy breeds, so the older multipurpose heritage breeds lost numbers and genetic diversity. Groups like The Livestock Conservancy now work to preserve them, and the total U.S. herd is still shrinking today. 
+livestockconservancy.org
+
+Cattle in the U.S. as of January 1, 2026: about 86.2 million. The USDA counted 86.2 million cattle and calves on U.S. farms that day. The more precise figure is 86.155 million, which is 316,900 fewer (0.4%) than a year earlier. Of that total, 27.6 million were beef cows, 1% fewer than the year before, and milk cows rose 2% to 9.57 million. The national herd has been getting smaller since 2019. 
+data.nass.usda.gov
+ +2",yes,"This answer states that the cows arrived in the 1490s, unlike the other two that stated the 1500s. This is really interesting because technically, it would still be correct as one of the articles does say that cattle was first brought in 1493, but that's not the article that is specifically cited for this answer. And, once again, the LLM has oferred a bunch of information that I did not request which makes the answer wrong."
+4,"Look through this information about cows in the US and summarize the information into three sentences. Also tell me how many cows were in America as of January 2026: https://allaboutbison.com/cattle-history-in-north-america/ , https://livestockconservancy.org/2026/06/08/heritage-cattle-in-american-history/ , https://www.nass.usda.gov/newsroom/2026/01-30-2026.  ",Perplexity,"""Best""",6:36,"As of Jan. 1, 2026, the US had 86.2 million head of cattle and calves on farms, according to USDA's NASS report. That figure counts all cattle and calves. It includes 37.2 million cows and heifers that have calved, made up of 27.6 million beef cows and 9.57 million milk cows.
+
+Three-sentence summary
+Cattle aren't native to the Americas. Spanish ships brought them from the Caribbean and Mexico starting in the late 1400s and 1500s, and English, French, Dutch and Swedish colonists added their own herds in the 1600s. Spanish stock became the Texas Longhorn, Florida Cracker, Pineywoods and Corriente, and later arrivals such as Devon and Randall Lineback adapted to local conditions. Cattle spread west with settlers and Texas drives, replaced the bison on the plains, and grew to a 2026 national herd of 86.2 million head, down slightly from the year before. Industrial agriculture's focus on high-yield breeds has endangered many heritage breeds.
+
+",yes,This was the best summary and most acurrate to what I asked for. The information is also correct. 
