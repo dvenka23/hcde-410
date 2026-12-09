@@ -1,1 +1,17 @@
 observation,theme
+Found an article by searching google,classic method
+Unsure which LLM to use,Confusion
+Opened a new Claude chat,basic method
+Inputs articles first,Impatient
+tells the LLM to summarize with a Please,classic method
+"waiting while loading, seems impatient",Impatient
+immediately intrigued by any visual on screen,visual stimulation
+reads through every line (cursor following),classic method
+highlighting to keep track of where she is,classic method
+laughs at the text,visual stimulation
+"""yes this is all true""",trusts own knowledge
+verified with own knowledge,trusts own knowledge
+inputted the same prompt into chatgpt,basic method
+read through writing and deemed it true based on personal knowledge again,trusts own knowledge
+said it was pretty much the same,Impatient
+zooming in/out to re-read and re-verify,classic method
